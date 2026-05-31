@@ -1,0 +1,10 @@
+PORT=3000
+NODE_ENV=development
+CORS_ORIGIN=http://localhost:51173
+
+DATABASE_URL="postgresql://postgres.[project-ref]:[password]@aws-0-[region]://"
+
+DIRECT_URL="postgresql://postgres:[password]@db.[project-ref]://"
+
+SUPABASE_URL="https://[project-ref].supabase.co"
+SUPABASE_ANON_KEY="your-anon-key"
